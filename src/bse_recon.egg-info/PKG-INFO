@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: bse-recon
+Version: 0.1.0
+Summary: BSE detector geometry, plotting, and surface reconstruction utilities.
+Author-email: Meet Upadhyay <meet.upadhyay@ubc.ca>
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.23
+Requires-Dist: matplotlib>=3.7
+Provides-Extra: science
+Requires-Dist: scienceplots>=2.0.0; extra == "science"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: ruff>=0.5.0; extra == "dev"
+
+# bse-recon
+
+BSE detector geometry, plotting, and reconstruction utilities.
